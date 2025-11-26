@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUANASTREAMING</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1 class="title">LUANASTREAMING</h1>
+  <p class="subtitle">Servicios Premium al mejor precio</p>
+</header>
+
+<!-- ========================================= -->
+<!--        SECCIÓN: SERVICIOS MÁS PEDIDOS     -->
+<!-- ========================================= -->
+<section class="top-section fade-in">
+  <h2 class="section-title">🔥 Servicios Más Pedidos</h2>
+
+  <div class="top-grid">
+    <div class="top-card">Netflix – S/10</div>
+    <div class="top-card">Disney+ – S/8</div>
+    <div class="top-card">Spotify Premium – S/10</div>
+    <div class="top-card">YouTube Premium – S/10</div>
+    <div class="top-card">MagisTV – S/15</div>
+  </div>
+</section>
+
+<!-- ========================================= -->
+<!--                CATÁLOGO                    -->
+<!-- ========================================= -->
+<section class="catalog fade-in">
+  <h2 class="section-title">📦 Catálogo Completo</h2>
+
+  <div class="card-grid">
+
+    <div class="card">
+      <h3>Netflix</h3>
+      <p>Plan Premium – S/10</p>
+      <button class="btn-info" onclick="openModal('Netflix', 'S/10 al mes')">Más información</button>
+    </div>
+
+    <div class="card">
+      <h3>Disney+</h3>
+      <p>Plan mensual – S/8</p>
+      <button class="btn-info" onclick="openModal('Disney+', 'S/8 al mes')">Más información</button>
+    </div>
+
+    <div class="card">
+      <h3>Spotify Premium</h3>
+      <p>S/10 al mes</p>
+      <button class="btn-info" onclick="openModal('Spotify Premium', 'S/10 al mes')">Más información</button>
+    </div>
+
+    <div class="card">
+      <h3>YouTube Premium</h3>
+      <p>S/10 al mes</p>
+      <button class="btn-info" onclick="openModal('YouTube Premium', 'S/10 al mes')">Más información</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================================= -->
+<!--              PREGUNTAS FRECUENTES          -->
+<!-- ========================================= -->
+<section class="faq fade-in">
+  <h2 class="section-title">❓ Preguntas Frecuentes</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">¿Cómo funciona el servicio?</button>
+    <div class="faq-answer">Te activamos el servicio en minutos, solo envías tu correo y realizas el pago.</div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">¿Qué pasa si falla la cuenta?</button>
+    <div class="faq-answer">Te damos reemplazo inmediato sin costo adicional.</div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">¿Modo de pago?</button>
+    <div class="faq-answer">Yape, Plin, Binance o transferencia bancaria.</div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">¿Cuánto demora la activación?</button>
+    <div class="faq-answer">Entre 1 y 5 minutos normalmente.</div>
+  </div>
+</section>
+
+<!-- ========================================= -->
+<!--                    FOOTER                  -->
+<!-- ========================================= -->
+<footer class="footer">
+  LUANASTREAMING © 2025 – Todos los derechos reservados
+</footer>
+
+<!-- ========================================= -->
+<!--              MODAL MÁS INFORMACIÓN         -->
+<!-- ========================================= -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-price"></p>
+  </div>
+</div>
+
+<!-- ========================================= -->
+<!--          BOTÓN FLOTANTE WHATSAPP           -->
+<!-- ========================================= -->
+<a href="https://wa.me/51XXXXXXXXX" class="whatsapp-float" target="_blank">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
